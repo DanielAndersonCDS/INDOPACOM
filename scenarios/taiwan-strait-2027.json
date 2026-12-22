@@ -1,0 +1,63 @@
+{
+  "key": "taiwan-strait-2027",
+  "name": "Taiwan Strait Contingency (2027)",
+  "description": "A blockade crisis around Taiwan escalates into multi-domain fighting. US carrier, submarine and bomber forces contest the first island chain while PLA Eastern Theater forces press the strait.",
+  "start_time": "2027-06-01T06:00:00Z",
+  "tick_minutes": 60,
+  "duration_ticks": 48,
+  "seed": 2027,
+  "escalation_start": 0.35,
+  "bounds": { "lat_min": 5, "lat_max": 32, "lon_min": 108, "lon_max": 148 },
+  "roe": { "US": "defend", "PRC": "press" },
+  "objectives": {
+    "US": [
+      "Keep Taiwan's sea and air approaches open",
+      "Preserve the carrier strike group",
+      "Hold the Philippine Sea as a sanctuary"
+    ],
+    "PRC": [
+      "Establish a blockade of Taiwan",
+      "Push US forces east of the first island chain",
+      "Seize an offshore lodgment"
+    ]
+  },
+  "zones": [
+    { "key": "taiwan", "name": "Taiwan", "lat": 23.7, "lon": 121.0, "radius_km": 180, "contested": true },
+    { "key": "strait", "name": "Taiwan Strait", "lat": 24.5, "lon": 119.5, "radius_km": 130, "contested": true },
+    { "key": "philippine-sea", "name": "Philippine Sea", "lat": 20.0, "lon": 128.0, "radius_km": 450 },
+    { "key": "luzon-strait", "name": "Luzon Strait", "lat": 21.3, "lon": 121.5, "radius_km": 160, "contested": true },
+    { "key": "guam", "name": "Guam", "lat": 13.58, "lon": 144.92, "radius_km": 220 },
+    { "key": "okinawa", "name": "Okinawa", "lat": 26.35, "lon": 127.77, "radius_km": 170 },
+    { "key": "scarborough", "name": "Scarborough Shoal", "lat": 15.15, "lon": 117.75, "radius_km": 220 },
+    { "key": "hainan", "name": "Hainan", "lat": 18.2, "lon": 109.7, "radius_km": 220 }
+  ],
+  "order_of_battle": [
+    { "platform": "cvn", "count": 1, "lat": 21.0, "lon": 127.0 },
+    { "platform": "ddg", "count": 3, "lat": 20.6, "lon": 127.6 },
+    { "platform": "ssn", "count": 2, "lat": 22.0, "lon": 124.0 },
+    { "platform": "f35c", "count": 4, "lat": 21.0, "lon": 127.0, "home": [21.0, 127.0] },
+    { "platform": "fa18", "count": 4, "lat": 21.0, "lon": 127.0, "home": [21.0, 127.0] },
+    { "platform": "e2d", "count": 1, "lat": 21.0, "lon": 127.0, "home": [21.0, 127.0] },
+    { "platform": "p8", "count": 2, "lat": 26.35, "lon": 127.77, "home": [26.35, 127.77] },
+    { "platform": "b21", "count": 2, "lat": 13.58, "lon": 144.92, "home": [13.58, 144.92] },
+    { "platform": "kc135", "count": 2, "lat": 26.35, "lon": 127.77, "home": [26.35, 127.77] },
+    { "platform": "thaad", "count": 1, "lat": 13.58, "lon": 144.92 },
+    { "platform": "thaad", "count": 1, "lat": 26.35, "lon": 127.77 },
+    { "platform": "mlr", "count": 2, "lat": 18.2, "lon": 120.9 },
+
+    { "platform": "cv003", "count": 1, "lat": 17.0, "lon": 113.0 },
+    { "platform": "t055", "count": 3, "lat": 25.0, "lon": 121.5 },
+    { "platform": "t052d", "count": 3, "lat": 24.0, "lon": 120.5 },
+    { "platform": "t054a", "count": 3, "lat": 26.0, "lon": 122.5 },
+    { "platform": "t093", "count": 2, "lat": 23.0, "lon": 123.0 },
+    { "platform": "t039a", "count": 3, "lat": 23.0, "lon": 118.0 },
+    { "platform": "j20", "count": 4, "lat": 25.5, "lon": 119.0, "home": [25.5, 119.0] },
+    { "platform": "j16", "count": 4, "lat": 26.0, "lon": 118.5, "home": [26.0, 118.5] },
+    { "platform": "h6k", "count": 2, "lat": 27.0, "lon": 117.0, "home": [27.0, 117.0] },
+    { "platform": "kj500", "count": 2, "lat": 26.0, "lon": 119.0, "home": [26.0, 119.0] },
+    { "platform": "df26", "count": 2, "lat": 26.5, "lon": 117.5 },
+    { "platform": "hq9b", "count": 2, "lat": 25.0, "lon": 119.5 },
+    { "platform": "t075", "count": 1, "lat": 23.0, "lon": 118.0 },
+    { "platform": "marine", "count": 2, "lat": 23.0, "lon": 118.0 }
+  ]
+}

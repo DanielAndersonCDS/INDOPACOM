@@ -1,0 +1,58 @@
+{
+  "key": "south-china-sea-2026",
+  "name": "South China Sea Flashpoint (2026)",
+  "description": "A collision and live-fire incident near Scarborough Shoal pulls a US carrier group and a PLA Southern Theater task force into a short, sharp contest over the Spratly and Scarborough approaches.",
+  "start_time": "2026-09-14T02:00:00Z",
+  "tick_minutes": 45,
+  "duration_ticks": 40,
+  "seed": 2026,
+  "escalation_start": 0.28,
+  "bounds": { "lat_min": 2, "lat_max": 26, "lon_min": 105, "lon_max": 135 },
+  "roe": { "US": "defend", "PRC": "press" },
+  "objectives": {
+    "US": [
+      "Keep freedom of navigation near Scarborough Shoal",
+      "Protect the carrier group and allies' shipping",
+      "Avoid a first strike on the Chinese mainland"
+    ],
+    "PRC": [
+      "Establish a cordon around Scarborough Shoal",
+      "Deter US surface action groups",
+      "Hold the Spratly anchorages"
+    ]
+  },
+  "zones": [
+    { "key": "scarborough", "name": "Scarborough Shoal", "lat": 15.15, "lon": 117.75, "radius_km": 200, "contested": true },
+    { "key": "spratly", "name": "Spratly Islands", "lat": 10.0, "lon": 114.0, "radius_km": 320, "contested": true },
+    { "key": "hainan", "name": "Hainan", "lat": 18.2, "lon": 109.7, "radius_km": 250 },
+    { "key": "palawan", "name": "Palawan", "lat": 9.5, "lon": 118.5, "radius_km": 260 },
+    { "key": "subic", "name": "Subic Bay", "lat": 14.8, "lon": 120.3, "radius_km": 220 },
+    { "key": "sulu", "name": "Sulu Sea", "lat": 8.0, "lon": 120.0, "radius_km": 400 }
+  ],
+  "order_of_battle": [
+    { "platform": "cvn", "count": 1, "lat": 12.0, "lon": 124.0 },
+    { "platform": "ddg", "count": 2, "lat": 13.0, "lon": 123.0 },
+    { "platform": "ssn", "count": 1, "lat": 11.0, "lon": 118.0 },
+    { "platform": "f35c", "count": 3, "lat": 12.0, "lon": 124.0, "home": [12.0, 124.0] },
+    { "platform": "fa18", "count": 3, "lat": 12.0, "lon": 124.0, "home": [12.0, 124.0] },
+    { "platform": "e2d", "count": 1, "lat": 12.0, "lon": 124.0, "home": [12.0, 124.0] },
+    { "platform": "p8", "count": 2, "lat": 14.8, "lon": 120.3, "home": [14.8, 120.3] },
+    { "platform": "b21", "count": 1, "lat": 13.58, "lon": 144.92, "home": [13.58, 144.92] },
+    { "platform": "thaad", "count": 1, "lat": 14.8, "lon": 120.3 },
+    { "platform": "mlr", "count": 2, "lat": 9.5, "lon": 118.5 },
+
+    { "platform": "t055", "count": 2, "lat": 16.0, "lon": 116.0 },
+    { "platform": "t052d", "count": 2, "lat": 15.0, "lon": 115.0 },
+    { "platform": "t054a", "count": 3, "lat": 14.0, "lon": 116.5 },
+    { "platform": "t093", "count": 1, "lat": 13.0, "lon": 115.0 },
+    { "platform": "t039a", "count": 2, "lat": 12.0, "lon": 113.0 },
+    { "platform": "j20", "count": 3, "lat": 18.2, "lon": 109.7, "home": [18.2, 109.7] },
+    { "platform": "j16", "count": 3, "lat": 16.0, "lon": 111.0, "home": [16.0, 111.0] },
+    { "platform": "h6k", "count": 2, "lat": 18.0, "lon": 110.0, "home": [18.0, 110.0] },
+    { "platform": "kj500", "count": 1, "lat": 17.0, "lon": 112.0, "home": [17.0, 112.0] },
+    { "platform": "df26", "count": 1, "lat": 18.0, "lon": 109.0 },
+    { "platform": "hq9b", "count": 1, "lat": 16.0, "lon": 112.0 },
+    { "platform": "t075", "count": 1, "lat": 12.0, "lon": 114.0 },
+    { "platform": "marine", "count": 1, "lat": 12.0, "lon": 114.0 }
+  ]
+}
